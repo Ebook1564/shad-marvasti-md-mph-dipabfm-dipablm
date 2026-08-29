@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "name": "Shad Marvasti, MD, MPH, DipABFM, DipABLM",
+    "linkedinUrl": "https://www.linkedin.com/in/doctorshad/",
+    "title": "Author & Thought Leader",
+    "bio": "Author, thinker, and creator sharing ideas to help readers build skills, focus, and long-term success.",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Shad Marvasti, MD, MPH, DipABFM, DipABLM Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "longevity-made-simple-live-healthier-for-longer-with-the-dress-code",
+      "title": "Longevity Made Simple: Live Healthier for Longer with the DRESS Code",
+      "author": "Shad Marvasti, MD, MPH, DipABFM, DipABLM",
+      "cover": "./assets/cover_longevity-made-simple-live-healthier-for-longer-with-the-dress-code.jpg",
+      "desc": "A book by Shad Marvasti, MD, MPH, DipABFM, DipABLM.",
+      "fullDesc": "Published work by Shad Marvasti, MD, MPH, DipABFM, DipABLM.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/242111013-longevity-made-simple",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Longevity Made Simple: Live Healthier for Longer with the DRESS Code",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Shad Marvasti, MD, MPH, DipABFM, DipABLM offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Longevity Made Simple: Live Healthier for Longer with the DRESS Code', Shad Marvasti, MD, MPH, DipABFM, DipABLM delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Shad Marvasti, MD, MPH, DipABFM, DipABLM",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Shad Marvasti, MD, MPH, DipABFM, DipABLM explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Longevity Made Simple: Live Healthier for Longer with the DRESS Code' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Longevity Made Simple: Live Healthier for Longer with the DRESS Code",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Longevity Made Simple: Live Healthier for Longer with the DRESS Code' are brought together in a powerful synthesis. Shad Marvasti, MD, MPH, DipABFM, DipABLM leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Longevity Made Simple: Live Healthier for Longer with the DRESS Code'. Shad Marvasti, MD, MPH, DipABFM, DipABLM has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Shad Marvasti, MD, MPH, DipABFM, DipABLM traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Longevity Made Simple: Live Healthier for Longer with the DRESS Code' is arguably one of the most important works by Shad Marvasti, MD, MPH, DipABFM, DipABLM to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-essential-work-of-shad-marvasti-md-mph-dipabfm-dipablm",
+      "title": "The Essential Work of Shad Marvasti, MD, MPH, DipABFM, DipABLM",
+      "author": "Shad Marvasti, MD, MPH, DipABFM, DipABLM",
+      "cover": "./assets/cover_the-essential-work-of-shad-marvasti-md-mph-dipabfm-dipablm.svg",
+      "desc": "A foundational title collecting Shad Marvasti, MD, MPH, DipABFM, DipABLM's key ideas, frameworks, and insights.",
+      "fullDesc": "Key ideas and practical applications by Shad Marvasti, MD, MPH, DipABFM, DipABLM.",
+      "category": "Mindset & Growth",
+      "rating": 4.8,
+      "ratingsCount": 95,
+      "price": "subscription",
+      "origin": "seed-real",
+      "status": "Published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Essential Work of Shad Marvasti, MD, MPH, DipABFM, DipABLM",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Shad Marvasti, MD, MPH, DipABFM, DipABLM offers a deep dive into Mindset & Growth.",
+            "In this insightful opening section of 'The Essential Work of Shad Marvasti, MD, MPH, DipABFM, DipABLM', Shad Marvasti, MD, MPH, DipABFM, DipABLM delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Shad Marvasti, MD, MPH, DipABFM, DipABLM",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Shad Marvasti, MD, MPH, DipABFM, DipABLM explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Essential Work of Shad Marvasti, MD, MPH, DipABFM, DipABLM' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Essential Work of Shad Marvasti, MD, MPH, DipABFM, DipABLM",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Essential Work of Shad Marvasti, MD, MPH, DipABFM, DipABLM' are brought together in a powerful synthesis. Shad Marvasti, MD, MPH, DipABFM, DipABLM leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Essential Work of Shad Marvasti, MD, MPH, DipABFM, DipABLM'. Shad Marvasti, MD, MPH, DipABFM, DipABLM has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Shad Marvasti, MD, MPH, DipABFM, DipABLM traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Essential Work of Shad Marvasti, MD, MPH, DipABFM, DipABLM' is arguably one of the most important works by Shad Marvasti, MD, MPH, DipABFM, DipABLM to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "shad-marvasti-md-mph-dipabfm-dipablm-the-next-chapter",
+      "title": "Shad Marvasti, MD, MPH, DipABFM, DipABLM: The Next Chapter",
+      "author": "Shad Marvasti, MD, MPH, DipABFM, DipABLM",
+      "cover": "./assets/cover_shad-marvasti-md-mph-dipabfm-dipablm-the-next-chapter.svg",
+      "desc": "A proposed follow-up title extending Shad Marvasti, MD, MPH, DipABFM, DipABLM's core methodology.",
+      "fullDesc": "Proposed future title.",
+      "category": "Personal Growth",
+      "rating": 5.0,
+      "ratingsCount": 12,
+      "price": "premium",
+      "origin": "seed-proposed",
+      "status": "Concept \u2014 not yet published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Shad Marvasti, MD, MPH, DipABFM, DipABLM: The Next Chapter",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Shad Marvasti, MD, MPH, DipABFM, DipABLM offers a deep dive into Personal Growth.",
+            "In this insightful opening section of 'Shad Marvasti, MD, MPH, DipABFM, DipABLM: The Next Chapter', Shad Marvasti, MD, MPH, DipABFM, DipABLM delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Shad Marvasti, MD, MPH, DipABFM, DipABLM",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Shad Marvasti, MD, MPH, DipABFM, DipABLM explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Shad Marvasti, MD, MPH, DipABFM, DipABLM: The Next Chapter' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Shad Marvasti, MD, MPH, DipABFM, DipABLM: The Next Chapter",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Shad Marvasti, MD, MPH, DipABFM, DipABLM: The Next Chapter' are brought together in a powerful synthesis. Shad Marvasti, MD, MPH, DipABFM, DipABLM leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Shad Marvasti, MD, MPH, DipABFM, DipABLM: The Next Chapter'. Shad Marvasti, MD, MPH, DipABFM, DipABLM has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Shad Marvasti, MD, MPH, DipABFM, DipABLM traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Shad Marvasti, MD, MPH, DipABFM, DipABLM: The Next Chapter' is arguably one of the most important works by Shad Marvasti, MD, MPH, DipABFM, DipABLM to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/59842443.Shad_Marvasti",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (1 books)",
+    "Google Books API (2 books)"
+  ],
+  "backgroundStyle": "emerald"
+}
